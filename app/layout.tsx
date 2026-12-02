@@ -7,6 +7,7 @@ import { siteConfig } from "@/lib/siteConfig";
 import { OrganizationLd } from "@/components/seo/JsonLd";
 import CookieConsent from "@/components/ui/CookieConsent";
 import Script from "next/script";
+import { Analytics } from "@vercel/analytics/next"
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -80,6 +81,7 @@ export default function RootLayout({
         <main id="main-content" className="flex-1 flex flex-col">
           {children}
         </main>
+        <Analytics />
         <Footer />
         <CookieConsent />
       </body>
